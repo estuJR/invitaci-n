@@ -1,3 +1,6 @@
+Aquí está el código completo corregido:
+
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -298,11 +301,6 @@ body {
     color: #f2e6c4;
     line-height: 1.4;
 }
-.family-banner .fam-text strong {
-    color: #d4af37;
-    font-weight: 600;
-    font-style: normal;
-}
 
 .scripture {
     text-align: center;
@@ -391,13 +389,6 @@ body {
 }
 
 .cta-wrap { text-align: center; }
-.cta-message {
-    font-size: 13px;
-    line-height: 1.75;
-    color: #b3c5d8;
-    margin-bottom: 24px;
-    font-weight: 300;
-}
 .cta-btn {
     position: relative;
     background: linear-gradient(135deg, #a78bfa 0%, #c4b5fd 50%, #f0abfc 100%);
@@ -592,7 +583,7 @@ body {
     <div class="body">
         <div class="family-banner">
             <div class="fam-icon">&#128106;</div>
-            <div class="fam-text">Ven con <strong>toda tu familia</strong><br>a vivir juntos la presencia de Dios</div>
+            <div class="fam-text">Ven con toda tu familia a vivir juntos la prescencia de Dios</div>
         </div>
 
         <div class="scripture">
@@ -622,9 +613,6 @@ body {
         </div>
 
         <div class="cta-wrap">
-            <p class="cta-message">
-                Re&uacute;ne a tu familia y s&eacute; parte de esta noche especial en la presencia de Dios.<br>Ven a proclamar Su palabra a tiempo y fuera de tiempo.
-            </p>
             <button class="cta-btn" id="confirmBtn">Confirmar Asistencia</button>
         </div>
     </div>
@@ -724,8 +712,6 @@ backBtn.addEventListener('click', function() {
     celebration.classList.remove('show');
 });
 
-// ===== CONTADOR REGRESIVO =====
-// Meta: viernes 28 de agosto de 2026, 8:15 PM (20:15)
 const targetDate = new Date(2026, 7, 28, 20, 15, 0).getTime();
 let exploded = false;
 
@@ -780,3 +766,4 @@ setInterval(updateCountdown, 1000);
 </script>
 </body>
 </html>
+```

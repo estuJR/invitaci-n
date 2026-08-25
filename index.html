@@ -223,9 +223,37 @@ body {
     font-weight: 400;
 }
 
+.family-banner {
+    position: relative;
+    z-index: 3;
+    margin: 0 44px 8px;
+    text-align: center;
+    background: linear-gradient(135deg, rgba(212,175,55,0.12), rgba(167,139,250,0.12));
+    border: 1px solid rgba(212,175,55,0.3);
+    border-radius: 14px;
+    padding: 16px 22px;
+}
+.family-banner .fam-icon {
+    font-size: 22px;
+    margin-bottom: 6px;
+    filter: drop-shadow(0 0 8px rgba(212,175,55,0.4));
+}
+.family-banner .fam-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #f2e6c4;
+    line-height: 1.4;
+}
+.family-banner .fam-text strong {
+    color: #d4af37;
+    font-weight: 600;
+    font-style: normal;
+}
+
 .body {
     position: relative;
-    padding: 8px 46px 46px;
+    padding: 24px 46px 46px;
     z-index: 3;
 }
 
@@ -504,36 +532,41 @@ body {
         <p class="title-sub">Una noche de oración, palabra y comunión</p>
     </div>
 
+    <div class="family-banner">
+        <div class="fam-icon">&#128106;</div>
+        <div class="fam-text">Ven con <strong>toda tu familia</strong><br>a vivir juntos la presencia de Dios</div>
+    </div>
+
     <div class="body">
         <div class="scripture">
             <div class="quote-mark">"</div>
             <p class="scripture-text">
-                Te encarezco delante de Dios y del Señor Jesucristo, que juzgará a los vivos y a los muertos en su manifestación y en su reino: que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina.
+                Te encarezco delante de Dios y del Se&ntilde;or Jesucristo, que juzgar&aacute; a los vivos y a los muertos en su manifestaci&oacute;n y en su reino: que prediques la palabra; que instes a tiempo y fuera de tiempo; redarguye, reprende, exhorta con toda paciencia y doctrina.
             </p>
             <div class="scripture-ref">2 Timoteo 4:1-5</div>
         </div>
 
         <div class="details">
             <div class="detail">
-                <span class="detail-icon">📅</span>
+                <span class="detail-icon">&#128197;</span>
                 <div class="detail-label">Fecha</div>
                 <div class="detail-value">Viernes 28<br>de agosto</div>
             </div>
             <div class="detail">
-                <span class="detail-icon">🕗</span>
+                <span class="detail-icon">&#128343;</span>
                 <div class="detail-label">Hora</div>
                 <div class="detail-value">8:00 PM</div>
             </div>
             <div class="detail">
-                <span class="detail-icon">⛪</span>
+                <span class="detail-icon">&#9962;</span>
                 <div class="detail-label">Lugar</div>
-                <div class="detail-value">Iglesia Rocío<br>del Cielo</div>
+                <div class="detail-value">Iglesia Roc&iacute;o<br>del Cielo</div>
             </div>
         </div>
 
         <div class="cta-wrap">
             <p class="cta-message">
-                Sé parte de esta noche especial en la presencia de Dios.<br>Ven a proclamar Su palabra a tiempo y fuera de tiempo.
+                Re&uacute;ne a tu familia y s&eacute; parte de esta noche especial en la presencia de Dios.<br>Ven a proclamar Su palabra a tiempo y fuera de tiempo.
             </p>
             <button class="cta-btn" id="confirmBtn">Confirmar Asistencia</button>
         </div>
@@ -542,10 +575,10 @@ body {
     <div class="celebration" id="celebration">
         <div class="cele-rays" id="celeRays"></div>
         <div class="cele-inner">
-            <div class="cele-check">✓</div>
-            <h2 class="cele-title">¡Gloria a Dios!</h2>
+            <div class="cele-check">&#10003;</div>
+            <h2 class="cele-title">&iexcl;Gloria a Dios!</h2>
             <p class="cele-text">
-                Tu asistencia ha sido confirmada. Te esperamos con los brazos abiertos para adorar juntos en Su presencia. ¡Que esta noche sea de gran bendición para tu vida!
+                Tu asistencia ha sido confirmada. Te esperamos con toda tu familia, con los brazos abiertos para adorar juntos en Su presencia. &iexcl;Que esta noche sea de gran bendici&oacute;n para tu hogar!
             </p>
             <p class="cele-verse">"Predica la palabra, insta a tiempo y fuera de tiempo"</p>
             <button class="cele-back" id="backBtn">Volver</button>
@@ -558,7 +591,7 @@ const raysEl = document.getElementById('rays');
 for (let i = 0; i < 9; i++) {
     const r = document.createElement('div');
     r.className = 'ray';
-    r.style.transform = `rotate(${(i - 4) * 12}deg)`;
+    r.style.transform = 'rotate(' + ((i - 4) * 12) + 'deg)';
     r.style.animationDelay = (i * 0.4) + 's';
     raysEl.appendChild(r);
 }
@@ -581,7 +614,7 @@ const celeRaysEl = document.getElementById('celeRays');
 for (let i = 0; i < 12; i++) {
     const r = document.createElement('div');
     r.className = 'cele-ray';
-    r.style.transform = `rotate(${i * 30}deg)`;
+    r.style.transform = 'rotate(' + (i * 30) + 'deg)';
     celeRaysEl.appendChild(r);
 }
 
@@ -607,16 +640,16 @@ function launchConfetti() {
         const drift = (Math.random() - 0.5) * 250;
         c.animate([
             { transform: 'translate(0,0) rotate(0deg)', opacity: 1 },
-            { transform: `translate(${drift}px, ${window.innerHeight + 40}px) rotate(${Math.random()*720}deg)`, opacity: 0 }
+            { transform: 'translate(' + drift + 'px, ' + (window.innerHeight + 40) + 'px) rotate(' + (Math.random()*720) + 'deg)', opacity: 0 }
         ], {
             duration: duration * 1000,
             easing: 'cubic-bezier(0.4, 0, 0.6, 1)'
         });
-        setTimeout(() => c.remove(), duration * 1000);
+        setTimeout(function() { c.remove(); }, duration * 1000);
     }
 }
 
-btn.addEventListener('click', () => {
+btn.addEventListener('click', function() {
     celebration.classList.add('show');
     launchConfetti();
     setTimeout(launchConfetti, 500);
@@ -624,7 +657,7 @@ btn.addEventListener('click', () => {
     setTimeout(launchConfetti, 1500);
 });
 
-backBtn.addEventListener('click', () => {
+backBtn.addEventListener('click', function() {
     celebration.classList.remove('show');
 });
 </script>

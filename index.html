@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Noche de Adoración - Iglesia Rocío del Cielo</title>
+<title>Noche de Adoracion - Iglesia Rocio del Cielo</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@200;300;400;500;600;700&display=swap');
 
@@ -130,7 +130,7 @@ body {
 
 .hero {
     position: relative;
-    padding: 58px 44px 36px;
+    padding: 58px 44px 30px;
     text-align: center;
     z-index: 3;
 }
@@ -223,15 +223,68 @@ body {
     font-weight: 400;
 }
 
-.family-banner {
+.countdown-wrap {
     position: relative;
     z-index: 3;
-    margin: 0 44px 8px;
+    margin: 0 44px 10px;
+    text-align: center;
+    background: linear-gradient(135deg, rgba(13,27,42,0.6), rgba(26,40,71,0.6));
+    border: 1px solid rgba(212,175,55,0.35);
+    border-radius: 16px;
+    padding: 22px 20px 24px;
+}
+.countdown-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #d4af37;
+    margin-bottom: 16px;
+    text-shadow: 0 0 10px rgba(212,175,55,0.4);
+}
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.cd-unit {
+    flex: 1;
+    max-width: 90px;
+    background: linear-gradient(160deg, rgba(167,139,250,0.15), rgba(13,27,42,0.4));
+    border: 1px solid rgba(212,175,55,0.25);
+    border-radius: 12px;
+    padding: 14px 6px;
+}
+.cd-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1;
+    text-shadow: 0 0 20px rgba(212,175,55,0.5);
+}
+.cd-name {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #94b3d1;
+    margin-top: 8px;
+}
+
+.body {
+    position: relative;
+    padding: 20px 46px 46px;
+    z-index: 3;
+}
+
+.family-banner {
     text-align: center;
     background: linear-gradient(135deg, rgba(212,175,55,0.12), rgba(167,139,250,0.12));
     border: 1px solid rgba(212,175,55,0.3);
     border-radius: 14px;
     padding: 16px 22px;
+    margin-bottom: 30px;
 }
 .family-banner .fam-icon {
     font-size: 22px;
@@ -249,12 +302,6 @@ body {
     color: #d4af37;
     font-weight: 600;
     font-style: normal;
-}
-
-.body {
-    position: relative;
-    padding: 24px 46px 46px;
-    z-index: 3;
 }
 
 .scripture {
@@ -518,26 +565,36 @@ body {
     <span class="corner br"></span>
 
     <div class="hero">
-        <div class="church-name">Iglesia Rocío del Cielo</div>
+        <div class="church-name">Iglesia Rocio del Cielo</div>
         <div class="ornament">
             <span class="line"></span>
             <span class="diamond"></span>
             <span class="line right"></span>
         </div>
-        <div class="eyebrow">Te invita a una noche de adoración</div>
+        <div class="eyebrow">Te invita a una noche de adoracion</div>
         <h1 class="title">
             <span class="shine">Insta a tiempo</span>
-            <span class="amp">— y fuera de tiempo —</span>
+            <span class="amp">&mdash; y fuera de tiempo &mdash;</span>
         </h1>
-        <p class="title-sub">Una noche de oración, palabra y comunión</p>
+        <p class="title-sub">Una noche de oracion, palabra y comunion</p>
     </div>
 
-    <div class="family-banner">
-        <div class="fam-icon">&#128106;</div>
-        <div class="fam-text">Ven con <strong>toda tu familia</strong><br>a vivir juntos la presencia de Dios</div>
+    <div class="countdown-wrap">
+        <div class="countdown-label" id="cdLabel">&#9203; La adoracion comienza en</div>
+        <div class="countdown" id="countdown">
+            <div class="cd-unit"><div class="cd-num" id="cdDays">00</div><div class="cd-name">Dias</div></div>
+            <div class="cd-unit"><div class="cd-num" id="cdHours">00</div><div class="cd-name">Horas</div></div>
+            <div class="cd-unit"><div class="cd-num" id="cdMins">00</div><div class="cd-name">Min</div></div>
+            <div class="cd-unit"><div class="cd-num" id="cdSecs">00</div><div class="cd-name">Seg</div></div>
+        </div>
     </div>
 
     <div class="body">
+        <div class="family-banner">
+            <div class="fam-icon">&#128106;</div>
+            <div class="fam-text">Ven con <strong>toda tu familia</strong><br>a vivir juntos la presencia de Dios</div>
+        </div>
+
         <div class="scripture">
             <div class="quote-mark">"</div>
             <p class="scripture-text">
@@ -575,9 +632,9 @@ body {
     <div class="celebration" id="celebration">
         <div class="cele-rays" id="celeRays"></div>
         <div class="cele-inner">
-            <div class="cele-check">&#10003;</div>
-            <h2 class="cele-title">&iexcl;Gloria a Dios!</h2>
-            <p class="cele-text">
+            <div class="cele-check" id="celeCheck">&#10003;</div>
+            <h2 class="cele-title" id="celeTitle">&iexcl;Gloria a Dios!</h2>
+            <p class="cele-text" id="celeText">
                 Tu asistencia ha sido confirmada. Te esperamos con toda tu familia, con los brazos abiertos para adorar juntos en Su presencia. &iexcl;Que esta noche sea de gran bendici&oacute;n para tu hogar!
             </p>
             <p class="cele-verse">"Predica la palabra, insta a tiempo y fuera de tiempo"</p>
@@ -621,6 +678,9 @@ for (let i = 0; i < 12; i++) {
 const btn = document.getElementById('confirmBtn');
 const celebration = document.getElementById('celebration');
 const backBtn = document.getElementById('backBtn');
+const celeCheck = document.getElementById('celeCheck');
+const celeTitle = document.getElementById('celeTitle');
+const celeText = document.getElementById('celeText');
 
 const colors = ['#d4af37', '#f9edc0', '#ffffff', '#94b3d1', '#ec4899', '#a855f7', '#60a5fa'];
 
@@ -650,6 +710,9 @@ function launchConfetti() {
 }
 
 btn.addEventListener('click', function() {
+    celeCheck.innerHTML = '&#10003;';
+    celeTitle.innerHTML = '&iexcl;Gloria a Dios!';
+    celeText.innerHTML = 'Tu asistencia ha sido confirmada. Te esperamos con toda tu familia, con los brazos abiertos para adorar juntos en Su presencia. &iexcl;Que esta noche sea de gran bendici&oacute;n para tu hogar!';
     celebration.classList.add('show');
     launchConfetti();
     setTimeout(launchConfetti, 500);
@@ -660,6 +723,60 @@ btn.addEventListener('click', function() {
 backBtn.addEventListener('click', function() {
     celebration.classList.remove('show');
 });
+
+// ===== CONTADOR REGRESIVO =====
+// Meta: viernes 28 de agosto de 2026, 8:15 PM (20:15)
+const targetDate = new Date(2026, 7, 28, 20, 15, 0).getTime();
+let exploded = false;
+
+const cdDays = document.getElementById('cdDays');
+const cdHours = document.getElementById('cdHours');
+const cdMins = document.getElementById('cdMins');
+const cdSecs = document.getElementById('cdSecs');
+const cdLabel = document.getElementById('cdLabel');
+
+function pad(n) { return String(n).padStart(2, '0'); }
+
+function bigCelebration() {
+    celeCheck.innerHTML = '&#128293;';
+    celeTitle.innerHTML = '&iexcl;Que comience la adoracion!';
+    celeText.innerHTML = 'Ha llegado el momento. Levantemos juntos nuestras manos y nuestra voz en la presencia de Dios. &iexcl;Bienvenidos a esta noche de gloria!';
+    celebration.classList.add('show');
+    for (let k = 0; k < 8; k++) {
+        setTimeout(launchConfetti, k * 500);
+    }
+}
+
+function updateCountdown() {
+    const now = new Date().getTime();
+    const diff = targetDate - now;
+
+    if (diff <= 0) {
+        cdDays.textContent = '00';
+        cdHours.textContent = '00';
+        cdMins.textContent = '00';
+        cdSecs.textContent = '00';
+        cdLabel.innerHTML = '&#10024; &iexcl;La adoracion ha comenzado! &#10024;';
+        if (!exploded) {
+            exploded = true;
+            bigCelebration();
+        }
+        return;
+    }
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+    cdDays.textContent = pad(days);
+    cdHours.textContent = pad(hours);
+    cdMins.textContent = pad(mins);
+    cdSecs.textContent = pad(secs);
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
 </script>
 </body>
 </html>

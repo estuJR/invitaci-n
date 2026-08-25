@@ -1,4 +1,4 @@
-Aquí está el código completo corregido:
+Claro. Aquí tienes el código completo:
 
 ```html
 <!DOCTYPE html>
@@ -301,6 +301,11 @@ body {
     color: #f2e6c4;
     line-height: 1.4;
 }
+.family-banner .fam-text strong {
+    color: #d4af37;
+    font-weight: 600;
+    font-style: normal;
+}
 
 .scripture {
     text-align: center;
@@ -389,6 +394,13 @@ body {
 }
 
 .cta-wrap { text-align: center; }
+.cta-message {
+    font-size: 13px;
+    line-height: 1.75;
+    color: #b3c5d8;
+    margin-bottom: 24px;
+    font-weight: 300;
+}
 .cta-btn {
     position: relative;
     background: linear-gradient(135deg, #a78bfa 0%, #c4b5fd 50%, #f0abfc 100%);
@@ -542,6 +554,99 @@ body {
     z-index: 25;
     pointer-events: none;
 }
+
+@media (max-width: 480px) {
+    body {
+        padding: 14px;
+        align-items: flex-start;
+    }
+
+    .card {
+        max-width: 100%;
+        border-radius: 22px;
+    }
+
+    .hero {
+        padding: 54px 30px 28px;
+    }
+
+    .church-name {
+        font-size: 11px;
+        letter-spacing: 4px;
+        line-height: 1.7;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 5px;
+        line-height: 1.9;
+    }
+
+    .title {
+        font-size: 44px;
+        line-height: 1.08;
+        max-width: 100%;
+        overflow-wrap: normal;
+    }
+
+    .title .shine {
+        display: block;
+        max-width: 100%;
+        white-space: normal;
+    }
+
+    .title .amp {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .title-sub {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .countdown-wrap {
+        margin: 0 28px 10px;
+        padding: 20px 12px 22px;
+    }
+
+    .countdown {
+        gap: 8px;
+    }
+
+    .cd-unit {
+        min-width: 0;
+        padding: 12px 4px;
+    }
+
+    .cd-num {
+        font-size: 34px;
+    }
+
+    .body {
+        padding: 20px 30px 42px;
+    }
+}
+
+@media (max-width: 360px) {
+    .hero {
+        padding-left: 26px;
+        padding-right: 26px;
+    }
+
+    .title {
+        font-size: 38px;
+    }
+
+    .title .amp {
+        font-size: 24px;
+    }
+
+    .countdown-wrap {
+        margin-left: 24px;
+        margin-right: 24px;
+    }
+}
 </style>
 </head>
 <body>
@@ -583,7 +688,7 @@ body {
     <div class="body">
         <div class="family-banner">
             <div class="fam-icon">&#128106;</div>
-            <div class="fam-text">Ven con toda tu familia a vivir juntos la prescencia de Dios</div>
+            <div class="fam-text">Ven con toda tu familia<br>a vivir juntos la prescencia de Dios</div>
         </div>
 
         <div class="scripture">

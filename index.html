@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Noche de Adoracion - Iglesia Rocio del Cielo</title>
+<title>Noche de Adoraci&oacute;n - Iglesia Roc&iacute;o del Cielo</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@200;300;400;500;600;700&display=swap');
 
@@ -666,23 +667,28 @@ body {
 
     <div class="hero">
         <div class="church-name">Iglesia Rocio del Cielo</div>
+        <div class="church-name">Iglesia Roc&iacute;o del Cielo</div>
         <div class="ornament">
             <span class="line"></span>
             <span class="diamond"></span>
             <span class="line right"></span>
         </div>
         <div class="eyebrow">Te invita a una noche de adoracion</div>
+        <div class="eyebrow">Te invita a una noche de adoraci&oacute;n</div>
         <h1 class="title">
             <span class="shine">Insta a tiempo</span>
             <span class="amp">&mdash; y fuera de tiempo &mdash;</span>
         </h1>
         <p class="title-sub">Una noche de oracion, palabra y comunion</p>
+        <p class="title-sub">Una noche de oraci&oacute;n, palabra y comuni&oacute;n</p>
     </div>
 
     <div class="countdown-wrap">
         <div class="countdown-label" id="cdLabel">&#9203; La adoracion comienza en</div>
+        <div class="countdown-label" id="cdLabel">&#9203; La adoraci&oacute;n comienza en</div>
         <div class="countdown" id="countdown">
             <div class="cd-unit"><div class="cd-num" id="cdDays">00</div><div class="cd-name">Dias</div></div>
+            <div class="cd-unit"><div class="cd-num" id="cdDays">00</div><div class="cd-name">D&iacute;as</div></div>
             <div class="cd-unit"><div class="cd-num" id="cdHours">00</div><div class="cd-name">Horas</div></div>
             <div class="cd-unit"><div class="cd-num" id="cdMins">00</div><div class="cd-name">Min</div></div>
             <div class="cd-unit"><div class="cd-num" id="cdSecs">00</div><div class="cd-name">Seg</div></div>
@@ -693,6 +699,7 @@ body {
         <div class="family-banner">
             <div class="fam-icon">&#128106;</div>
             <div class="fam-text">Ven con toda tu familia<br>a vivir juntos la prescencia de Dios</div>
+            <div class="fam-text">Ven con toda tu familia<br>a vivir juntos la presencia de Dios</div>
         </div>
 
         <div class="scripture">
@@ -837,6 +844,7 @@ function pad(n) { return String(n).padStart(2, '0'); }
 function bigCelebration() {
     celeCheck.innerHTML = '&#128293;';
     celeTitle.innerHTML = '&iexcl;Que comience la adoracion!';
+    celeTitle.innerHTML = '&iexcl;Que comience la adoraci&oacute;n!';
     celeText.innerHTML = 'Ha llegado el momento. Levantemos juntos nuestras manos y nuestra voz en la presencia de Dios. &iexcl;Bienvenidos a esta noche de gloria!';
     celebration.classList.add('show');
     for (let k = 0; k < 8; k++) {
@@ -854,6 +862,7 @@ function updateCountdown() {
         cdMins.textContent = '00';
         cdSecs.textContent = '00';
         cdLabel.innerHTML = '&#10024; &iexcl;La adoracion ha comenzado! &#10024;';
+        cdLabel.innerHTML = '&#10024; &iexcl;La adoraci&oacute;n ha comenzado! &#10024;';
         if (!exploded) {
             exploded = true;
             bigCelebration();

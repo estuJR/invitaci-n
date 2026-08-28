@@ -770,8 +770,8 @@ backBtn.addEventListener('click', function() {
 });
 
 // ===== CONTADOR REGRESIVO =====
-// Meta: viernes 28 de agosto de 2026, 8:15 PM (20:15)
-const targetDate = new Date(2026, 7, 28, 20, 15, 0).getTime();
+// Meta: viernes 28 de agosto de 2026, 8:00 PM (20:00)
+const targetDate = new Date(2026, 7, 28, 20, 0, 0).getTime();
 let exploded = false;
 
 const cdDays = document.getElementById('cdDays');
@@ -784,8 +784,8 @@ function pad(n) { return String(n).padStart(2, '0'); }
 
 function bigCelebration() {
     celeCheck.innerHTML = '&#128293;';
-    celeTitle.innerHTML = '&iexcl;Que comience la adoraci&oacute;n!';
-    celeText.innerHTML = 'Ha llegado el momento. Levantemos juntos nuestras manos y nuestra voz en la presencia de Dios. &iexcl;Bienvenidos a esta noche de gloria!';
+    celeTitle.innerHTML = '&iexcl;Bienvenidos! Que Dios les bendiga';
+    celeText.innerHTML = 'Que hoy sea una vigilia donde la presencia de Dios se manifieste y llene sus vidas. &iexcl;Que comience esta noche de gloria!';
     formBtn.style.display = 'none';
     celebration.classList.add('show');
     for (let k = 0; k < 8; k++) {
